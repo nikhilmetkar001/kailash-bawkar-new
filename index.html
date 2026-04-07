@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>K15 Design Studio | Kailash Bawkar</title>
+  <meta name="description" content="K15 Design Studio – Premium Interior Design, Space Planning, 3D Visualization & Project Management by Kailash Bawkar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ EDIT MODE BANNER ═══════════════════ -->
+  <div id="editBanner" class="edit-banner hidden">
+    <span>✏️ Edit Mode Active – Click any highlighted text to edit</span>
+    <button onclick="toggleEditMode()" class="btn-save">💾 Save & Exit</button>
+  </div>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-k">K</span><span class="logo-15">15</span>
+        <span class="logo-ds">DESIGN STUDIO</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button onclick="toggleEditMode()" class="btn-edit-toggle" title="Edit Content">
+          <i class="fas fa-pencil-alt"></i> Edit
+        </button>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-image-slot" id="heroBgSlot">
+        <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb3?w=1600&q=80" alt="Interior Design" id="heroBgImg" class="hero-bg-img" />
+        <button class="change-img-btn" onclick="changeHeroImage()" title="Change Background Image">
+          <i class="fas fa-camera"></i>
+        </button>
+      </div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag editable-block" data-key="heroTag">Design | Planning | 3D | Interior</div>
+      <h1 class="hero-title">
+        <span class="editable-inline" data-key="heroName" contenteditable="false">Kailash Bawkar</span>
+      </h1>
+      <p class="hero-subtitle editable-block" data-key="heroSubtitle">Founder & Principal Designer</p>
+      <p class="hero-studio editable-block" data-key="heroStudio">K15 Design Studio</p>
+      <p class="hero-desc editable-block" data-key="heroDesc">Crafting interiors that reflect personalities, values, and dreams — since 2021</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num editable-inline" data-key="statProjects" contenteditable="false">15+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num editable-inline" data-key="statYears" contenteditable="false">3+</span>
+          <span class="stat-label">Years Active</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num editable-inline" data-key="statCities" contenteditable="false">4</span>
+          <span class="stat-label">Cities</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ═══════════════════ ABOUT SECTION ═══════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-col">
+          <div class="about-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=800&q=80" alt="K15 Design Studio" id="aboutImg" class="about-img" />
+            <button class="change-img-btn change-img-overlay" onclick="changeAboutImage()" title="Change Image">
+              <i class="fas fa-camera"></i>
+            </button>
+            <div class="about-badge">
+              <span class="badge-year editable-inline" data-key="foundedYear" contenteditable="false">2021</span>
+              <span class="badge-text">Est.</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content-col">
+          <div class="section-tag">About Us</div>
+          <h2 class="section-title">
+            <span class="editable-inline" data-key="aboutTitle" contenteditable="false">Designing Spaces That Tell Your Story</span>
+          </h2>
+          <p class="about-desc editable-block" data-key="aboutDesc1">
+            Founded in 2021, K15 Design Studio works with clients to create their dream homes. Rather than focusing on large-scale projects, our mission is to focus on the individual's social, environmental, and economic needs — designing interiors that fully reflect their preferences and personalities.
+          </p>
+          <p class="about-desc editable-block" data-key="aboutDesc2">
+            Our design philosophy revolves around the belief that a well-designed space can profoundly impact the way people live, work, and interact. We strive to create environments that not only meet practical needs but also inspire and uplift.
+          </p>
+          <p class="about-desc editable-block" data-key="aboutDesc3">
+            Our approach is deeply collaborative — ensuring that the final design not only meets our high standards but exceeds the expectations of every client we serve.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight">
+              <i class="fas fa-home"></i>
+              <span class="editable-inline" data-key="highlight1" contenteditable="false">Residential Experts</span>
+            </div>
+            <div class="highlight">
+              <i class="fas fa-building"></i>
+              <span class="editable-inline" data-key="highlight2" contenteditable="false">Commercial Design</span>
+            </div>
+            <div class="highlight">
+              <i class="fas fa-utensils"></i>
+              <span class="editable-inline" data-key="highlight3" contenteditable="false">Retail & Restaurant</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SERVICES SECTION ═══════════════════ -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">What We Do</div>
+        <h2 class="section-title editable-inline" data-key="servicesTitle" contenteditable="false">Our Services</h2>
+        <p class="section-desc editable-block" data-key="servicesDesc">From concept to completion, we deliver holistic design solutions tailored to you.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-num="01">
+          <div class="service-icon"><i class="fas fa-lightbulb"></i></div>
+          <h3 class="editable-inline" data-key="service1Title" contenteditable="false">Concept Development</h3>
+          <p class="editable-block" data-key="service1Desc">We transform your ideas and lifestyle into a cohesive design concept — mood boards, material palettes, and spatial narratives.</p>
+        </div>
+        <div class="service-card" data-num="02">
+          <div class="service-icon"><i class="fas fa-ruler-combined"></i></div>
+          <h3 class="editable-inline" data-key="service2Title" contenteditable="false">Space Planning</h3>
+          <p class="editable-block" data-key="service2Desc">Optimizing every square foot for functionality, flow, and aesthetic harmony — custom-fit to your needs and lifestyle.</p>
+        </div>
+        <div class="service-card" data-num="03">
+          <div class="service-icon"><i class="fas fa-cube"></i></div>
+          <h3 class="editable-inline" data-key="service3Title" contenteditable="false">3D Visualization</h3>
+          <p class="editable-block" data-key="service3Desc">Photorealistic 3D renders and walkthroughs that let you experience your space before construction begins.</p>
+        </div>
+        <div class="service-card" data-num="04">
+          <div class="service-icon"><i class="fas fa-tasks"></i></div>
+          <h3 class="editable-inline" data-key="service4Title" contenteditable="false">Project Management</h3>
+          <p class="editable-block" data-key="service4Desc">End-to-end supervision of execution — coordinating vendors, timelines, and quality control so you don't have to.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECTS SECTION ═══════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Portfolio</div>
+        <h2 class="section-title editable-inline" data-key="projectsTitle" contenteditable="false">Featured Projects</h2>
+        <p class="section-desc editable-block" data-key="projectsDesc">A curated selection of spaces we've designed across Mumbai, Nagpur, and beyond.</p>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" onclick="filterProjects('all')">All</button>
+        <button class="filter-btn" onclick="filterProjects('residential')">Residential</button>
+        <button class="filter-btn" onclick="filterProjects('commercial')">Commercial</button>
+        <button class="filter-btn" onclick="filterProjects('retail')">Retail</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?w=700&q=80" alt="Bhosle Residence" class="project-img" id="projImg1" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg1')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj1Name" contenteditable="false">Bhosle Residence</h3>
+            <p class="editable-inline project-loc" data-key="proj1Loc" contenteditable="false">Navi Mumbai</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700&q=80" alt="Dhuri Residence" class="project-img" id="projImg2" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg2')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj2Name" contenteditable="false">Dhuri Residence</h3>
+            <p class="editable-inline project-loc" data-key="proj2Loc" contenteditable="false">Bhayander</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=700&q=80" alt="2250 sqft Andheri" class="project-img" id="projImg3" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg3')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj3Name" contenteditable="false">2250 sqft Apartment</h3>
+            <p class="editable-inline project-loc" data-key="proj3Loc" contenteditable="false">Andheri, Mumbai</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1616137466211-f939a420be84?w=700&q=80" alt="Lower Parel Residence" class="project-img" id="projImg4" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg4')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj4Name" contenteditable="false">1800 sqft Residence</h3>
+            <p class="editable-inline project-loc" data-key="proj4Loc" contenteditable="false">Lower Parel, Mumbai</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=700&q=80" alt="Khar Residence" class="project-img" id="projImg5" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg5')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj5Name" contenteditable="false">2100 sqft Apartment</h3>
+            <p class="editable-inline project-loc" data-key="proj5Loc" contenteditable="false">Khar Road, Mumbai</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="residential">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1598928636135-d146006ff4be?w=700&q=80" alt="Kids Bedroom Nagpur" class="project-img" id="projImg6" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg6')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Residential</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj6Name" contenteditable="false">Kids Bedroom</h3>
+            <p class="editable-inline project-loc" data-key="proj6Loc" contenteditable="false">Nagpur</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="retail">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&q=80" alt="Chakhna House" class="project-img" id="projImg7" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg7')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Retail</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj7Name" contenteditable="false">Chakhna House</h3>
+            <p class="editable-inline project-loc" data-key="proj7Loc" contenteditable="false">Nagpur</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="retail">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80" alt="Jimo Restaurant" class="project-img" id="projImg8" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg8')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Retail</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj8Name" contenteditable="false">Jimo Restaurant</h3>
+            <p class="editable-inline project-loc" data-key="proj8Loc" contenteditable="false">Nagpur</p>
+          </div>
+        </div>
+
+        <div class="project-card" data-category="commercial">
+          <div class="project-img-wrap">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=700&q=80" alt="Avenues Around The World" class="project-img" id="projImg9" />
+            <button class="change-img-btn change-img-project" onclick="changeProjectImage('projImg9')" title="Change Image"><i class="fas fa-camera"></i></button>
+            <div class="project-category">Commercial</div>
+          </div>
+          <div class="project-info">
+            <h3 class="editable-inline" data-key="proj9Name" contenteditable="false">Avenues Around The World</h3>
+            <p class="editable-inline project-loc" data-key="proj9Loc" contenteditable="false">Vile Parle, Mumbai</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EXPERIENCE / SKILLS SECTION ═══════════════════ -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="exp-grid">
+
+        <!-- Skills -->
+        <div class="skills-col">
+          <div class="section-tag">Expertise</div>
+          <h2 class="section-title editable-inline" data-key="skillsTitle" contenteditable="false">Skills & Tools</h2>
+          <p class="about-desc editable-block" data-key="skillsDesc">A blend of creative vision and technical precision drives every project at K15.</p>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill1Name" contenteditable="false">AutoCAD / Space Planning</span>
+                <span class="skill-pct editable-inline" data-key="skill1Pct" contenteditable="false">95%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill2Name" contenteditable="false">3D Visualization (3ds Max / SketchUp)</span>
+                <span class="skill-pct editable-inline" data-key="skill2Pct" contenteditable="false">90%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill3Name" contenteditable="false">Concept Development</span>
+                <span class="skill-pct editable-inline" data-key="skill3Pct" contenteditable="false">92%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill4Name" contenteditable="false">Project Management</span>
+                <span class="skill-pct editable-inline" data-key="skill4Pct" contenteditable="false">88%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill5Name" contenteditable="false">Residential & Commercial Design</span>
+                <span class="skill-pct editable-inline" data-key="skill5Pct" contenteditable="false">96%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="96"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span class="editable-inline" data-key="skill6Name" contenteditable="false">Client Consultation</span>
+                <span class="skill-pct editable-inline" data-key="skill6Pct" contenteditable="false">98%</span>
+              </div>
+              <div class="skill-bar"><div class="skill-fill" data-width="98"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="timeline-col">
+          <div class="section-tag">Journey</div>
+          <h2 class="section-title editable-inline" data-key="expTitle" contenteditable="false">Experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year editable-inline" data-key="exp1Year" contenteditable="false">2021 – Present</span>
+                <h4 class="editable-inline" data-key="exp1Role" contenteditable="false">Founder & Principal Designer</h4>
+                <p class="editable-inline timeline-company" data-key="exp1Company" contenteditable="false">K15 Design Studio, Mumbai</p>
+                <p class="editable-block" data-key="exp1Desc">Founded K15 Design Studio with a client-first philosophy. Led residential, retail, and commercial projects across Mumbai and Nagpur.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year editable-inline" data-key="exp2Year" contenteditable="false">2019 – 2021</span>
+                <h4 class="editable-inline" data-key="exp2Role" contenteditable="false">Senior Interior Designer</h4>
+                <p class="editable-inline timeline-company" data-key="exp2Company" contenteditable="false">Design Consultancy, Mumbai</p>
+                <p class="editable-block" data-key="exp2Desc">Executed high-end design consultancy for architectural firms across Andheri, Khar, and Lower Parel locations.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-year editable-inline" data-key="exp3Year" contenteditable="false">2016 – 2019</span>
+                <h4 class="editable-inline" data-key="exp3Role" contenteditable="false">Interior Designer</h4>
+                <p class="editable-inline timeline-company" data-key="exp3Company" contenteditable="false">Architecture Firm, Mumbai</p>
+                <p class="editable-block" data-key="exp3Desc">Developed design concepts, space planning and 3D visualization for luxury residential clients.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ TESTIMONIALS SECTION ═══════════════════ -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="section-tag">Testimonials</div>
+        <h2 class="section-title editable-inline" data-key="testimonialsTitle" contenteditable="false">What Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="editable-block" data-key="test1Text">"K15 transformed our home into something beyond our imagination. Kailash understood our vision perfectly and delivered a stunning result."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">B</div>
+            <div>
+              <strong class="editable-inline" data-key="test1Name" contenteditable="false">Bhosle Family</strong>
+              <span class="editable-inline" data-key="test1Loc" contenteditable="false"> · Navi Mumbai</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="editable-block" data-key="test2Text">"From concept to execution, the process was seamless. The 3D visualization helped us approve every detail before work began."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">D</div>
+            <div>
+              <strong class="editable-inline" data-key="test2Name" contenteditable="false">Dhuri Family</strong>
+              <span class="editable-inline" data-key="test2Loc" contenteditable="false"> · Bhayander</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p class="editable-block" data-key="test3Text">"Our restaurant looks absolutely breathtaking. Customers constantly compliment the ambiance. K15 exceeded every expectation!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <strong class="editable-inline" data-key="test3Name" contenteditable="false">Jimo Restaurant</strong>
+              <span class="editable-inline" data-key="test3Loc" contenteditable="false"> · Nagpur</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CONTACT SECTION ═══════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-col">
+          <div class="section-tag">Let's Connect</div>
+          <h2 class="section-title editable-inline" data-key="contactTitle" contenteditable="false">Start Your Dream Space</h2>
+          <p class="about-desc editable-block" data-key="contactDesc">Have a project in mind? We'd love to hear about it. Reach out and let's create something extraordinary together.</p>
+          <div class="contact-details">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-val editable-inline" data-key="contactPhone" contenteditable="false">9870789787 / 9867389974</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-val editable-inline" data-key="contactEmail" contenteditable="false">hello@k15designstudio.com</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-label">Location</span>
+                <span class="contact-val editable-inline" data-key="contactCity" contenteditable="false">Mumbai, Maharashtra, India</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-globe"></i></div>
+              <div>
+                <span class="contact-label">Website</span>
+                <span class="contact-val editable-inline" data-key="contactWeb" contenteditable="false">www.k15designstudio.com</span>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-btn" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-btn" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="contact-form-col">
+          <form class="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" />
+            </div>
+            <div class="form-group">
+              <label for="project">Project Type</label>
+              <select id="project">
+                <option value="">Select type...</option>
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Retail / Restaurant</option>
+                <option>3D Visualization Only</option>
+                <option>Consultation</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-k">K</span><span class="logo-15">15</span>
+          <span class="logo-ds">DESIGN STUDIO</span>
+        </div>
+        <p class="footer-copy editable-block" data-key="footerCopy">© 2024 K15 Design Studio by Kailash Bawkar. All rights reserved.</p>
+        <p class="footer-tagline editable-block" data-key="footerTagline">Design | Planning | 3D | Interior</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════ IMAGE CHANGE MODAL ═══════════════════ -->
+  <div id="imgModal" class="modal hidden">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-box">
+      <h3>Change Image</h3>
+      <p>Paste a new image URL below:</p>
+      <input type="text" id="imgUrlInput" placeholder="https://example.com/image.jpg" />
+      <div class="modal-btns">
+        <button onclick="applyImageChange()" class="btn btn-primary">Apply</button>
+        <button onclick="closeModal()" class="btn btn-outline">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ TOAST NOTIFICATION ═══════════════════ -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
